@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Year with IBS – Looking Back on 2026 | IBS Girl</title>
+
+<meta name="description" content="Looking back on my IBS journey in 2026, from gluten-free cooking to growing vegetables, travelling and creating IBS Girl.">
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #fff0f5;
+  color: #333;
+  margin: 0;
+  line-height: 1.8;
+}
+
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #80536b;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.date {
+  text-align: center;
+  color: #666;
+}
+
+figure {
+  margin: 25px 0;
+  text-align: center;
+}
+
+img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  border-radius: 10px;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #666;
+}
+
+a {
+  color: #80536b;
+}
+
+.signature {
+  font-weight: bold;
+  color: #80536b;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<a href="index.html">Back to Home</a>
+
+<h1>My Year with IBS – Looking Back on 2026</h1>
+
+<p class="date">27 December 2026</p>
+
+<p>As we come to the end of 2026, I thought I would take a little time to look back on my IBS journey.</p>
+
+<p>Living with IBS hasn't always been easy. There have been good days and bad days, and I'm still learning what I can and cannot eat. Just when I think I've worked something out, IBS sometimes throws another challenge my way.</p>
+
+<p>I've had to say goodbye to some of my favourite foods, but I've also discovered new ones. Changing to gluten-free bread and pasta has made a difference for me, and I've really enjoyed experimenting in the kitchen and creating my own gluten-free recipes.</p>
+
+<figure>
+<img src="PXL_20261226_131227915.jpg" alt="My homemade gluten-free party food" loading="lazy">
+<figcaption>My homemade gluten-free party food.</figcaption>
+</figure>
+
+<p>One of my biggest achievements this year has been creating IBS Girl and sharing my experiences with others. I never imagined that my little website would receive over 1,000 visits and reach people in different countries around the world.</p>
+
+<p>I wanted to show that living with IBS doesn't mean you have to give up doing the things you love. I still enjoy growing my own vegetables, cooking, going on holiday and volunteering as a Street Pastor.</p>
+
+<figure>
+<img src="PXL_20260909_130129645.jpg" alt="Homegrown carrots and leeks" loading="lazy">
+<figcaption>Carrots and leeks from my garden.</figcaption>
+</figure>
+
+<p>There are still days when IBS gets me down, and that's OK. We don't have to be positive all the time.</p>
+
+<figure>
+<img src="PXL_20260120_184653063.NIGHT.jpg" alt="Northern Lights over the water in Tromso" loading="lazy">
+<figcaption>A special memory from my holiday in Tromsø.</figcaption>
+</figure>
+
+<p>Thank you to everyone who has read my blogs, tried my recipes, followed me on social media and supported me along the way. It really does mean a lot to me.</p>
+
+<p>I wish you all a happy and healthy New Year.</p>
+
+<p class="signature">IBS Girl – One Day at a Time.</p>
+
+<a href="index.html">Back to Home</a>
+
+</main>
+</body>
+</html>
